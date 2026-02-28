@@ -1,0 +1,4 @@
+{
+    "command": "npm install && npm run lint && npm run build",
+    "working_directory": "/home/kavia/workspace/code-generation/e-commerce-test-platform-233491-233538/ecommerce_frontend"
+}
